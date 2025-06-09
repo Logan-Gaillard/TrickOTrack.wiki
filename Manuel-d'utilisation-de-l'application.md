@@ -5,7 +5,7 @@ Récupérez la dernière version disponible [ici](https://github.com/Logan-Gaill
 
 ## Première utilisation :
 Lorsque vous ouvrez pour la première fois l'application vous arrivez sur une page de connexion comme celle-ci dessous<br>
-(Si vous possédez dors et déjà un compte, nous pouvez accéder à la page de connexion en cliquant sur le bouton "Se connecter") 
+(Si vous possédez dors et déjà un compte, nous pouvez accéder à la page de connexion en cliquant sur le bouton "Se connecter") <br>
 <img src="https://github.com/user-attachments/assets/90d72a50-6340-49cb-b5d0-e91d3a1d5ecc" height="500">
 
 Une fois l'inscription/l'authentification effectué, vous serez amener à la page principale de l'application.
